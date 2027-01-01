@@ -1,4 +1,4 @@
-const API_BASE = '/api'
+const API_BASE = 'https://adwise-yo3v.onrender.com/api'
 
 function getToken() {
   return localStorage.getItem('trackr_token')
