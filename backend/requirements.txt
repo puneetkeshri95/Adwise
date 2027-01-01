@@ -37,3 +37,6 @@ pytest-asyncio==0.24.0
 
 # ── Utilities ──
 pandas==2.2.2
+
+
+psycopg2-binary==2.9.10
