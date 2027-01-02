@@ -2,6 +2,17 @@
 
 Production-ready Meta Ads + website journey attribution dashboard.
 
+**🚀 Live Demo:** [Explore Namyah](https://adwisee.netlify.app/)
+
+**⚙️ Backend API Documentation:** [View API Docs](https://adwise-yo3v.onrender.com/docs)
+
+## Application Preview
+
+Explore the fully deployed application and its interface:
+
+<img width="1917" height="860" alt="image" src="https://github.com/user-attachments/assets/e7430c7c-7ca7-478c-b33a-20d7cc57d7cf" />
+
+
 - **Backend:** FastAPI + SQLAlchemy 2.0 (async) + Alembic + APScheduler + SlowAPI
 - **DB:** SQLite (dev) / PostgreSQL (prod, asyncpg) — schema is multi-tenant ready (`tenant_id` on every table)
 - **Frontend:** React 18 + Vite + Tailwind + Recharts
@@ -25,7 +36,8 @@ copy .env.example .env  # then fill META_APP_ID/SECRET/ENCRYPTION_KEY
 .\.venv\Scripts\python -m uvicorn app.main:app --app-dir backend --reload --port 8000
 ```
 
-API docs: http://localhost:8000/docs
+API docs (local): http://localhost:8000/docs
+
 Login (seeded): `demo@namyah.com` / `password123`
 
 ### 2. Frontend
@@ -128,7 +140,7 @@ For dev convenience, `init_db()` runs `Base.metadata.create_all` on startup.
 - Multi-tenant isolation: every query scopes by `tenant_id`
 
 ## Project layout
-```
+```text
 backend/
   app/
     api/routes/  auth, dashboard, tracking, sync, meta, reporting
